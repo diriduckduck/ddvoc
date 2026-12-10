@@ -1,0 +1,103 @@
+[
+  {
+    "word": "sergeant",
+    "pos": "명사",
+    "mean": "병장, 하사관, 부사관, 경사",
+    "root": "servire (섬기다)",
+    "tag": "serv (섬기다·지키다)",
+    "origin": "라틴어 serviens(섬기는 사람, servire의 현재분사)가 고대 프랑스어 sergent(하인, 관리)를 거쳐 → 상관을 받드는 군인 → 병장, 하사관, (경찰) 경사. 철자 g가 발음되지 않는 점([싸-전트])도 함께 외우세요."
+  },
+  {
+    "root": "servire (섬기다)",
+    "tag": "serv (섬기다·지키다)",
+    "origin": "라틴어 servire(섬기다, servus '노예'에서) → 시중들다, 봉사하다, (음식을) 내다. -ant(하는 사람)가 붙은 servant는 '섬기는 사람' → 하인, 종업원, 공무원(civil servant)입니다.",
+    "forms": [
+      {
+        "word": "serve",
+        "pos": "동사",
+        "mean": "섬기다, 봉사하다, 제공하다, (음식을) 내다, 근무하다, 복역하다"
+      },
+      {
+        "word": "servant",
+        "pos": "명사",
+        "mean": "하인, 종, 고용인, 공무원"
+      }
+    ]
+  },
+  {
+    "word": "poll",
+    "pos": "명사/동사",
+    "mean": "여론조사, 투표, 투표수, 득표하다, 여론조사하다",
+    "root": "중세 네덜란드어 polle (머리)",
+    "tag": "lu / lav (씻다)",
+    "origin": "중세 네덜란드어·저지 독일어 polle(머리, 정수리) → 사람 '머릿수'를 세는 것 → 투표, 여론조사. 겉모양만 pollute와 비슷할 뿐 '씻다(lu)'와는 관계없는 단어입니다."
+  },
+  {
+    "root": "pol (앞으로) + luere (더럽히다)",
+    "tag": "lu / lav (씻다)",
+    "origin": "라틴어 polluere(더럽히다; por '앞으로' + luere '더럽히다·씻어 내다') → 오염시키다. -ant가 붙은 pollutant는 '오염시키는 것' → 오염 물질입니다.",
+    "forms": [
+      {
+        "word": "pollute",
+        "pos": "동사",
+        "mean": "오염시키다, 더럽히다"
+      },
+      {
+        "word": "pollution",
+        "pos": "명사",
+        "mean": "오염, 공해"
+      },
+      {
+        "word": "pollutant",
+        "pos": "명사",
+        "mean": "오염 물질, 오염원"
+      }
+    ]
+  },
+  {
+    "word": "lotion",
+    "pos": "명사",
+    "mean": "로션, 바르는 물약, 세척제",
+    "root": "lav / lu (씻다)",
+    "tag": "lu / lav (씻다)",
+    "origin": "라틴어 lavare(씻다)의 과거분사 lotus(씻긴) → lotio(씻기) → 피부를 씻고 바르는 액체 → 로션. 세면대(lavatory), 세탁(laundry)도 같은 '씻다' 계열입니다."
+  },
+  {
+    "word": "ablution",
+    "pos": "명사",
+    "mean": "목욕재계, 몸을 씻음, 세정 의식",
+    "root": "ab (떨어져) + luere (씻다)",
+    "tag": "lu / lav (씻다)",
+    "origin": "라틴어 ab(떼어 내다) + luere(씻다) → '때를 씻어 떼어 내다' → (종교 의식으로) 몸을 씻음, 목욕재계."
+  },
+  {
+    "root": "di (떨어져) + luere (씻다)",
+    "tag": "lu / lav (씻다)",
+    "origin": "라틴어 di(따로, 흩어) + luere(씻다) → '물로 씻어 흩어지게 하다' → 묽게 하다, 희석하다, (힘을) 약화시키다. diluent는 희석제입니다.",
+    "forms": [
+      {
+        "word": "dilute",
+        "pos": "동사/형용사",
+        "mean": "희석하다, 묽게 하다, 약화시키다, 희석된"
+      },
+      {
+        "word": "dilution",
+        "pos": "명사",
+        "mean": "희석, 묽게 함, 약화"
+      },
+      {
+        "word": "diluent",
+        "pos": "명사/형용사",
+        "mean": "희석제, 희석액, 희석하는"
+      }
+    ]
+  },
+  {
+    "word": "deluge",
+    "pos": "명사/동사",
+    "mean": "대홍수, 폭우, 쇄도, 범람시키다, 쇄도하다",
+    "root": "di (떨어져) + luere (씻다)",
+    "tag": "lu / lav (씻다)",
+    "origin": "라틴어 diluvium(홍수; dis '멀리' + luere '씻어 내다') → 모든 것을 씻어 가는 물 → 대홍수, 쇄도. 노아의 홍수를 the Deluge라고 합니다."
+  }
+]
