@@ -1,0 +1,138 @@
+[
+  {
+    "root": "ad (~에) + luere (씻다)",
+    "tag": "lu / lav (씻다)",
+    "origin": "라틴어 alluvius(물에 씻겨 온; ad '~쪽으로' + luere '씻다') → 강물이 씻어 날라 쌓아 놓은 흙 → 충적토. alluvial은 '충적의'입니다.",
+    "forms": [
+      {
+        "word": "alluvium",
+        "pos": "명사",
+        "mean": "충적토, 충적층"
+      },
+      {
+        "word": "alluvial",
+        "pos": "형용사",
+        "mean": "충적의, 충적토의"
+      }
+    ]
+  },
+  {
+    "word": "lava",
+    "pos": "명사",
+    "mean": "용암",
+    "root": "lavare (씻다)",
+    "tag": "lu / lav (씻다)",
+    "origin": "라틴어 lavare(씻다)가 나폴리 방언 lava(비 온 뒤 거리를 씻어 흐르는 물줄기)로 → 베수비오 화산에서 흘러내리는 '용암'을 가리키게 됐습니다."
+  },
+  {
+    "root": "lavare (씻다)",
+    "tag": "lu / lav (씻다)",
+    "origin": "라틴어 lavandaria(씻을 것들, lavare에서) → 빨래(laundry). launder는 '빨다'에서 '돈을 세탁하다'까지 뜻이 넓어졌습니다(money laundering).",
+    "forms": [
+      {
+        "word": "launder",
+        "pos": "동사",
+        "mean": "세탁하다, 빨다, (돈을) 세탁하다"
+      },
+      {
+        "word": "laundry",
+        "pos": "명사",
+        "mean": "세탁물, 빨래, 세탁소"
+      }
+    ]
+  },
+  {
+    "root": "lavare (씻다)",
+    "tag": "lu / lav (씻다)",
+    "origin": "고대 프랑스어 lavasse(억수 같은 비, laver '씻다'에서) → 비가 쏟아지듯 아낌없이 퍼붓는 → 아낌없는, 호화로운, 낭비하는.",
+    "forms": [
+      {
+        "word": "lavish",
+        "pos": "형용사/동사",
+        "mean": "호화로운, 아낌없는, 후한, 낭비하는, 아낌없이 주다"
+      },
+      {
+        "word": "lavishness",
+        "pos": "명사",
+        "mean": "호화로움, 아낌없음, 낭비"
+      }
+    ]
+  },
+  {
+    "word": "lavatory",
+    "pos": "명사",
+    "mean": "화장실, 세면장",
+    "root": "lavare (씻다) + ory (장소)",
+    "tag": "lu / lav (씻다)",
+    "origin": "라틴어 lavatorium(씻는 곳; lavare + -ory '장소') → 세면장, 화장실. observatory·laboratory의 -ory와 같은 '장소' 접미사입니다."
+  },
+  {
+    "root": "고대 노르드어 þéttr (빽빽한)",
+    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "origin": "고대 노르드어 þéttr(빽빽한, 물이 새지 않는)에서 온 게르만어 → 꽉 조인, 팽팽한. lu(씻다)와는 관계없고, loose(느슨한)의 반대말로 짝지어 외우세요.",
+    "forms": [
+      {
+        "word": "tight",
+        "pos": "형용사/부사",
+        "mean": "꽉 끼는, 단단한, 팽팽한, 빠듯한, 엄격한, 꽉"
+      },
+      {
+        "word": "tighten",
+        "pos": "동사",
+        "mean": "조이다, 단단히 하다, 강화하다"
+      },
+      {
+        "word": "tightness",
+        "pos": "명사",
+        "mean": "단단함, 빡빡함, 조임, 긴장"
+      }
+    ]
+  },
+  {
+    "word": "uptight",
+    "pos": "형용사",
+    "mean": "긴장한, 초조한, 딱딱한, 고지식한",
+    "root": "up (완전히) + tight",
+    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "origin": "up(완전히, 위로) + tight(팽팽한) → 신경이 바짝 조여진 → 긴장한, 초조한, 딱딱하게 구는. 20세기 미국 구어에서 생긴 말입니다."
+  },
+  {
+    "root": "고대 노르드어 lauss (풀린)",
+    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "origin": "고대 노르드어 lauss(풀린, 자유로운)에서 → 느슨한, 풀린. loosen은 '느슨하게 하다'입니다. lose(잃다)와 철자가 비슷하니 o 두 개를 기억하세요.",
+    "forms": [
+      {
+        "word": "loose",
+        "pos": "형용사/동사",
+        "mean": "느슨한, 헐렁한, 풀린, 놓아주다"
+      },
+      {
+        "word": "loosen",
+        "pos": "동사",
+        "mean": "느슨하게 하다, 풀다, 완화하다"
+      },
+      {
+        "word": "looseness",
+        "pos": "명사",
+        "mean": "느슨함, 헐렁함, 방종"
+      }
+    ]
+  },
+  {
+    "root": "languere (시들다)",
+    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "origin": "라틴어 languere(힘이 빠지다, 축 늘어지다)에서 → languish '시들다, 괴로워하다', languid '나른한, 힘없는'. lax(느슨한)와 같은 '늘어짐' 계열로 봅니다.",
+    "forms": [
+      {
+        "word": "languish",
+        "pos": "동사",
+        "mean": "시들다, 약해지다, 괴로워하다, 방치되다"
+      },
+      {
+        "word": "languid",
+        "pos": "형용사",
+        "mean": "나른한, 힘없는, 축 늘어진, 활기 없는"
+      }
+    ]
+  }
+]
