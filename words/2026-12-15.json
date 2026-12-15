@@ -1,0 +1,172 @@
+[
+  {
+    "root": "kata (아래로, 완전히) + lysis (풀기)",
+    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "origin": "그리스어 kata(완전히, 아래로) + lysis(풀기, 그리스어 lyein(풀다; loose와 같은 뿌리 *leu-)) → '완전히 풀어 놓다' → 반응을 풀어 빠르게 하다 → 촉매 작용. catalyst는 자신은 변하지 않고 반응을 일으키는 '촉매, 기폭제'입니다.",
+    "forms": [
+      {
+        "word": "catalyze",
+        "pos": "동사",
+        "mean": "촉매 작용을 하다, 촉진하다, 일으키다"
+      },
+      {
+        "word": "catalysis",
+        "pos": "명사",
+        "mean": "촉매 작용"
+      },
+      {
+        "word": "catalytic",
+        "pos": "형용사",
+        "mean": "촉매의, 촉매 작용의"
+      },
+      {
+        "word": "catalyst",
+        "pos": "명사",
+        "mean": "촉매, 기폭제, 계기"
+      }
+    ]
+  },
+  {
+    "root": "psycho (정신) + analysis (분석)",
+    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "origin": "그리스어 psyche(영혼, 정신) + analysis(분석) → 정신을 풀어 헤쳐 살피기 → 정신 분석. 프로이트가 만든 치료법의 이름입니다.",
+    "forms": [
+      {
+        "word": "psychoanalyze",
+        "pos": "동사",
+        "mean": "정신 분석하다"
+      },
+      {
+        "word": "psychoanalysis",
+        "pos": "명사",
+        "mean": "정신 분석, 정신 분석학"
+      },
+      {
+        "word": "psychoanalytic",
+        "pos": "형용사",
+        "mean": "정신 분석의, 정신 분석학적인"
+      },
+      {
+        "word": "psychoanalyst",
+        "pos": "명사",
+        "mean": "정신 분석가, 정신 분석의"
+      }
+    ]
+  },
+  {
+    "root": "para (옆으로) + lysis (풀기)",
+    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "origin": "그리스어 para(옆, 한쪽) + lysis(풀기, 그리스어 lyein(풀다; loose와 같은 뿌리 *leu-)) → '몸 한쪽이 풀려 버림' → 마비. 마비되면 근육이 '풀려서' 힘이 들어가지 않는다고 생각하면 됩니다.",
+    "forms": [
+      {
+        "word": "paralyze",
+        "pos": "동사",
+        "mean": "마비시키다, 무력하게 만들다, 정지시키다"
+      },
+      {
+        "word": "paralysis",
+        "pos": "명사",
+        "mean": "마비, 정체, 무기력"
+      },
+      {
+        "word": "paralytic",
+        "pos": "형용사/명사",
+        "mean": "마비된, 마비의, 마비 환자"
+      }
+    ]
+  },
+  {
+    "root": "ana (위로, 완전히) + lysis (풀기)",
+    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "origin": "그리스어 ana(위로, 완전히) + lysis(풀기, 그리스어 lyein(풀다; loose와 같은 뿌리 *leu-)) → '완전히 풀어 헤치다' → 덩어리를 요소로 풀어 살피다 → 분석. analyst는 분석가입니다.",
+    "forms": [
+      {
+        "word": "analyze",
+        "pos": "동사",
+        "mean": "분석하다, 검토하다, 해석하다"
+      },
+      {
+        "word": "analysis",
+        "pos": "명사",
+        "mean": "분석, 해석, 검토"
+      },
+      {
+        "word": "analytical",
+        "pos": "형용사",
+        "mean": "분석적인, 분석의"
+      },
+      {
+        "word": "analyst",
+        "pos": "명사",
+        "mean": "분석가, 분석 전문가, 애널리스트"
+      }
+    ]
+  },
+  {
+    "word": "save",
+    "pos": "동사/전치사",
+    "mean": "구하다, 저축하다, 절약하다, 저장하다, 막다, ~을 제외하고",
+    "root": "salvus (온전한)",
+    "tag": "salv (온전한·구하다)",
+    "origin": "라틴어 salvare(구하다, salvus '온전한, 무사한'에서) → 고대 프랑스어 sauver → 구하다, 저축하다, 절약하다. safe(안전한)와 같은 뿌리지만 뜻이 다른 단어입니다."
+  },
+  {
+    "root": "salvus (온전한)",
+    "tag": "salv (온전한·구하다)",
+    "origin": "라틴어 salvus(온전한, 다치지 않은)가 고대 프랑스어 sauf를 거쳐 → 안전한, 무사한. safety는 '안전'입니다. 인사말 salute(건강을 빌다)도 같은 뿌리입니다.",
+    "forms": [
+      {
+        "word": "safe",
+        "pos": "형용사/명사",
+        "mean": "안전한, 무사한, 신중한, 금고"
+      },
+      {
+        "word": "safety",
+        "pos": "명사",
+        "mean": "안전, 안전성, 무사"
+      }
+    ]
+  },
+  {
+    "word": "salvation",
+    "pos": "명사",
+    "mean": "구원, 구조, 구제, 구세주",
+    "root": "salvare (구하다) + tion",
+    "tag": "salv (온전한·구하다)",
+    "origin": "라틴어 salvatio(구원, salvare '구하다'에서) → 죄와 위험에서 구해 냄 → 구원, 구조, 구제."
+  },
+  {
+    "root": "salvare (구하다) + age",
+    "tag": "salv (온전한·구하다)",
+    "origin": "중세 라틴어 salvagium(구조, salvare '구하다'에서) → 난파선·화재에서 물건을 구해 냄 → 구조, 인양, 회수. salvageable은 '구해 낼 수 있는'입니다.",
+    "forms": [
+      {
+        "word": "salvage",
+        "pos": "동사/명사",
+        "mean": "구조하다, 인양하다, 회수하다, 구하다, 구조, 인양, 폐품"
+      },
+      {
+        "word": "salvageable",
+        "pos": "형용사",
+        "mean": "구조할 수 있는, 회수 가능한, 살릴 수 있는"
+      }
+    ]
+  },
+  {
+    "root": "ab (떨어져) + solvere (풀다)",
+    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "origin": "라틴어 ab(떨어져) + solvere(풀다; se '따로' + luere '풀다') → absolutus '모든 제약에서 풀려난' → 절대적인, 완전한. 왕이 법에서 풀려나 마음대로 하는 것이 '절대 왕정'입니다. solve(풀다)도 같은 뿌리입니다.",
+    "forms": [
+      {
+        "word": "absolute",
+        "pos": "형용사/명사",
+        "mean": "절대적인, 완전한, 순수한, 확실한, 절대적인 것"
+      },
+      {
+        "word": "absoluteness",
+        "pos": "명사",
+        "mean": "절대성, 완전함, 무제한"
+      }
+    ]
+  }
+]
