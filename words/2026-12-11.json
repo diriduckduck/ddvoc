@@ -68,7 +68,7 @@
   },
   {
     "root": "고대 노르드어 þéttr (빽빽한)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "고대 노르드어 þéttr(빽빽한, 물이 새지 않는)에서 온 게르만어 → 꽉 조인, 팽팽한. lu(씻다)와는 관계없고, loose(느슨한)의 반대말로 짝지어 외우세요.",
     "forms": [
       {
@@ -93,12 +93,12 @@
     "pos": "형용사",
     "mean": "긴장한, 초조한, 딱딱한, 고지식한",
     "root": "up (완전히) + tight",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "up(완전히, 위로) + tight(팽팽한) → 신경이 바짝 조여진 → 긴장한, 초조한, 딱딱하게 구는. 20세기 미국 구어에서 생긴 말입니다."
   },
   {
     "root": "고대 노르드어 lauss (풀린)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "고대 노르드어 lauss(풀린, 자유로운)에서 → 느슨한, 풀린. loosen은 '느슨하게 하다'입니다. lose(잃다)와 철자가 비슷하니 o 두 개를 기억하세요.",
     "forms": [
       {
@@ -120,7 +120,7 @@
   },
   {
     "root": "languere (시들다)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "라틴어 languere(힘이 빠지다, 축 늘어지다)에서 → languish '시들다, 괴로워하다', languid '나른한, 힘없는'. lax(느슨한)와 같은 '늘어짐' 계열로 봅니다.",
     "forms": [
       {

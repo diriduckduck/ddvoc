@@ -4,7 +4,7 @@
     "pos": "명사/동사",
     "mean": "즐거움, 풍미, 양념, 렐리시, 즐기다, 좋아하다",
     "root": "re + laisser (남기다)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "고대 프랑스어 relais(남겨진 것; re '뒤에' + laisser '놓아두다', 라틴어 laxare(느슨하게 하다, laxus '느슨한')에서) → 먹고 난 뒤 혀에 남는 맛 → 풍미, 즐거움, 즐기다."
   },
   {
@@ -12,7 +12,7 @@
     "pos": "명사/동사",
     "mean": "임대차 계약, 임대, 임대하다, 임차하다",
     "root": "laisser (놓아주다)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "라틴어 laxare(느슨하게 하다, laxus '느슨한')이 고대 프랑스어 laisser(놓아주다, 맡기다)로 → 땅·건물을 남에게 맡겨 쓰게 하다 → 임대(하다)."
   },
   {
@@ -20,7 +20,7 @@
     "pos": "명사",
     "mean": "임대인, 빌려주는 사람",
     "root": "lease + or (하는 사람)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "lease(임대하다) + -or(하는 사람) → 빌려주는 사람 → 임대인. mentor/mentee처럼 -or는 '주는 쪽', -ee는 '받는 쪽'입니다."
   },
   {
@@ -28,7 +28,7 @@
     "pos": "명사",
     "mean": "임차인, 빌리는 사람",
     "root": "lease + ee (받는 사람)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "lease(임대하다) + -ee(받는 사람) → 빌려 쓰는 사람 → 임차인. lessor(임대인)와 짝으로, -ee는 employee·mentee처럼 '받는 쪽'입니다."
   },
   {
@@ -36,7 +36,7 @@
     "pos": "동사/명사",
     "mean": "풀어 주다, 석방하다, 발표하다, 출시하다, 방출하다, 석방, 발표, 출시",
     "root": "re + laxare (느슨하게 하다)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "라틴어 re(다시, 뒤로) + laxare(느슨하게 하다) → '죄었던 것을 다시 풀어 주다' → 풀어 주다, 석방하다, 공개하다, 출시하다."
   },
   {
@@ -44,7 +44,7 @@
     "pos": "동사/명사",
     "mean": "미루다, 연기하다, 지연시키다, 지연, 연기",
     "root": "de + laier (남겨 두다)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "고대 프랑스어 delaier(de '떼어' + laier '남겨 두다, 놓아두다') → 일을 뒤에 남겨 두다 → 미루다, 지연. laier는 laxare 계열로 보는 설이 일반적입니다."
   },
   {
@@ -52,12 +52,12 @@
     "pos": "명사/동사",
     "mean": "교대, 릴레이, 계주, 중계, 중계하다, 전달하다",
     "root": "re + laier (남겨 두다)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "고대 프랑스어 relaier(re '다시' + laier '남겨 두다') → 지친 말을 남겨 두고 새 말로 갈아타게 대기시켜 둔 것 → 교대, 릴레이, 중계하다."
   },
   {
     "root": "re + laxare (느슨하게 하다)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "라틴어 re(다시) + laxare(느슨하게 하다) → '다시 느슨하게 풀다' → 긴장을 풀다, 휴식하다, (규제를) 완화하다.",
     "forms": [
       {
@@ -74,7 +74,7 @@
   },
   {
     "root": "laxus (느슨한)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "라틴어 laxus(느슨한) → 느슨한, 해이한, 관대한. laxity는 '해이함'. 변비약(laxative)도 장을 '느슨하게' 하는 약입니다.",
     "forms": [
       {
@@ -91,7 +91,7 @@
   },
   {
     "root": "electro (전기) + lysis (풀다)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "electro(전기) + 그리스어 lysis(풀기, 분해; lyein '풀다') → 전기로 물질을 풀어 나누다 → 전기 분해. lyein은 loose와 같은 인도유럽어 뿌리 *leu-(풀다)입니다.",
     "forms": [
       {
@@ -116,7 +116,7 @@
     "pos": "명사",
     "mean": "전해질, 전해액",
     "root": "electro (전기) + lytos (풀린)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "electro(전기) + 그리스어 lytos(풀린) → 물에 녹아 이온으로 풀려 전기를 통하게 하는 물질 → 전해질. 이온 음료 광고의 '전해질'이 이 단어입니다."
   }
 ]

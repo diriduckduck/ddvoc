@@ -1,7 +1,7 @@
 [
   {
     "root": "kata (아래로, 완전히) + lysis (풀기)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "그리스어 kata(완전히, 아래로) + lysis(풀기, 그리스어 lyein(풀다; loose와 같은 뿌리 *leu-)) → '완전히 풀어 놓다' → 반응을 풀어 빠르게 하다 → 촉매 작용. catalyst는 자신은 변하지 않고 반응을 일으키는 '촉매, 기폭제'입니다.",
     "forms": [
       {
@@ -28,7 +28,7 @@
   },
   {
     "root": "psycho (정신) + analysis (분석)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "그리스어 psyche(영혼, 정신) + analysis(분석) → 정신을 풀어 헤쳐 살피기 → 정신 분석. 프로이트가 만든 치료법의 이름입니다.",
     "forms": [
       {
@@ -55,7 +55,7 @@
   },
   {
     "root": "para (옆으로) + lysis (풀기)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "그리스어 para(옆, 한쪽) + lysis(풀기, 그리스어 lyein(풀다; loose와 같은 뿌리 *leu-)) → '몸 한쪽이 풀려 버림' → 마비. 마비되면 근육이 '풀려서' 힘이 들어가지 않는다고 생각하면 됩니다.",
     "forms": [
       {
@@ -77,7 +77,7 @@
   },
   {
     "root": "ana (위로, 완전히) + lysis (풀기)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "그리스어 ana(위로, 완전히) + lysis(풀기, 그리스어 lyein(풀다; loose와 같은 뿌리 *leu-)) → '완전히 풀어 헤치다' → 덩어리를 요소로 풀어 살피다 → 분석. analyst는 분석가입니다.",
     "forms": [
       {
@@ -154,7 +154,7 @@
   },
   {
     "root": "ab (떨어져) + solvere (풀다)",
-    "tag": "느슨함·팽팽함 (loose / lang / tight)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
     "origin": "라틴어 ab(떨어져) + solvere(풀다; se '따로' + luere '풀다') → absolutus '모든 제약에서 풀려난' → 절대적인, 완전한. 왕이 법에서 풀려나 마음대로 하는 것이 '절대 왕정'입니다. solve(풀다)도 같은 뿌리입니다.",
     "forms": [
       {
