@@ -1,0 +1,132 @@
+[
+  {
+    "root": "ab (떨어져) + solvere (풀다)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
+    "origin": "라틴어 solvere(풀다; se '따로' + luere '풀다') 앞에 ab(떨어져)가 붙어 → '죄나 의무에서 풀어 떼어 주다' → 사면하다, 면제하다. absolute(모든 제약에서 풀린 → 절대적인)와 같은 짝입니다.",
+    "forms": [
+      {
+        "word": "absolve",
+        "pos": "동사",
+        "mean": "용서하다, 사면하다, 면제하다, 무죄를 선고하다"
+      },
+      {
+        "word": "absolution",
+        "pos": "명사",
+        "mean": "사면, 면죄, 용서, 면제"
+      }
+    ]
+  },
+  {
+    "root": "dis (흩어) + solvere (풀다)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
+    "origin": "라틴어 solvere(풀다; se '따로' + luere '풀다') 앞에 dis(흩어)가 붙은 dissolutus '풀어져 흐트러진' → 도덕이 풀어진 → 방탕한, 타락한. dissolve(녹이다)와 같은 동사에서 나왔지만 뜻이 '방탕'으로 갈라졌습니다.",
+    "forms": [
+      {
+        "word": "dissolute",
+        "pos": "형용사",
+        "mean": "방탕한, 타락한, 무절제한"
+      },
+      {
+        "word": "dissoluteness",
+        "pos": "명사",
+        "mean": "방탕, 타락, 무절제"
+      }
+    ]
+  },
+  {
+    "root": "dis (흩어) + solvere (풀다)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
+    "origin": "라틴어 solvere(풀다; se '따로' + luere '풀다') 앞에 dis(흩어)가 붙어 → '풀어서 흩어지게 하다' → 녹이다, 용해하다, (조직·결혼을) 해산하다, 해소하다.",
+    "forms": [
+      {
+        "word": "dissolve",
+        "pos": "동사",
+        "mean": "녹이다, 용해하다, 해산하다, 해소하다, 사라지다"
+      },
+      {
+        "word": "dissolution",
+        "pos": "명사",
+        "mean": "용해, 해산, 해체, 소멸"
+      }
+    ]
+  },
+  {
+    "root": "ir (아닌) + re + solvere (풀다)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
+    "origin": "ir(아닌) + resolute(단호한) → 마음이 하나로 '풀려 정해지지' 않은 → 우유부단한, 결단력 없는. resolute의 반대말입니다.",
+    "forms": [
+      {
+        "word": "irresolute",
+        "pos": "형용사",
+        "mean": "우유부단한, 결단력 없는, 망설이는"
+      },
+      {
+        "word": "irresolution",
+        "pos": "명사",
+        "mean": "우유부단, 결단력 부족, 망설임"
+      }
+    ]
+  },
+  {
+    "root": "re (다시, 완전히) + solvere (풀다)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
+    "origin": "라틴어 solvere(풀다; se '따로' + luere '풀다') 앞에 re(완전히)가 붙어 → 문제를 완전히 풀다 → 해결하다. 망설임을 풀어 하나로 정하다 → 결심하다. resolute는 '마음이 정해진 → 단호한', resolution은 '결심, 해결, (화면의) 해상도'입니다.",
+    "forms": [
+      {
+        "word": "resolve",
+        "pos": "동사/명사",
+        "mean": "해결하다, 결심하다, 결의하다, 분해하다, 결심, 결의"
+      },
+      {
+        "word": "resolute",
+        "pos": "형용사",
+        "mean": "단호한, 확고한, 결연한"
+      },
+      {
+        "word": "resolution",
+        "pos": "명사",
+        "mean": "결심, 결의, 해결, 해상도, 분해"
+      }
+    ]
+  },
+  {
+    "word": "solution",
+    "pos": "명사",
+    "mean": "해결책, 해답, 해법, 용액, 용해",
+    "root": "solvere (풀다) + tion",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
+    "origin": "라틴어 solvere(풀다; se '따로' + luere '풀다')의 명사형 solutio → 문제를 푼 것 → 해결책, 해답. 고체가 풀려 녹아든 것 → 용액. 두 뜻 모두 '풀다'에서 나왔습니다."
+  },
+  {
+    "word": "solvent",
+    "pos": "명사/형용사",
+    "mean": "용매, 용제, 지불 능력이 있는",
+    "root": "solvere (풀다) + ent (하는 것)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
+    "origin": "라틴어 solvere(풀다; se '따로' + luere '풀다') + -ent(~하는 것) → '녹이는 것' → 용매. 빚을 '풀어 갚을 수 있는' → 지불 능력이 있는. solute(녹는 것, 용질)와 짝입니다: -ent는 녹이는 쪽, -ute는 녹는 쪽."
+  },
+  {
+    "word": "solute",
+    "pos": "명사",
+    "mean": "용질",
+    "root": "solvere (풀다)의 과거분사 solutus",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
+    "origin": "라틴어 solutus(풀린, solvere의 과거분사) → '녹아 풀린 것' → 용질. solvent(녹이는 것, 용매)와 헷갈리지 마세요: 소금물에서 물이 solvent, 소금이 solute입니다."
+  },
+  {
+    "word": "soluble",
+    "pos": "형용사",
+    "mean": "녹는, 용해성의, 해결할 수 있는",
+    "root": "solvere (풀다) + ble (할 수 있는)",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
+    "origin": "라틴어 solvere(풀다; se '따로' + luere '풀다') + -ble(~할 수 있는) → 풀 수 있는 → (물에) 녹는, (문제를) 해결할 수 있는."
+  },
+  {
+    "word": "insoluble",
+    "pos": "형용사",
+    "mean": "녹지 않는, 불용성의, 해결할 수 없는",
+    "root": "in (아닌) + soluble",
+    "tag": "풀다·느슨함 (lax / lysis / solv / loose)",
+    "origin": "in(아닌) + soluble(녹는, 풀 수 있는) → 녹지 않는, 해결할 수 없는. soluble의 반대말입니다."
+  }
+]
