@@ -107,12 +107,12 @@
     "pos": "동사/전치사",
     "mean": "구하다, 저축하다, 절약하다, 저장하다, 막다, ~을 제외하고",
     "root": "salvus (온전한)",
-    "tag": "salv (온전한·구하다)",
+    "tag": "sol / salv / hol (온전한·전체)",
     "origin": "라틴어 salvare(구하다, salvus '온전한, 무사한'에서) → 고대 프랑스어 sauver → 구하다, 저축하다, 절약하다. safe(안전한)와 같은 뿌리지만 뜻이 다른 단어입니다."
   },
   {
     "root": "salvus (온전한)",
-    "tag": "salv (온전한·구하다)",
+    "tag": "sol / salv / hol (온전한·전체)",
     "origin": "라틴어 salvus(온전한, 다치지 않은)가 고대 프랑스어 sauf를 거쳐 → 안전한, 무사한. safety는 '안전'입니다. 인사말 salute(건강을 빌다)도 같은 뿌리입니다.",
     "forms": [
       {
@@ -132,12 +132,12 @@
     "pos": "명사",
     "mean": "구원, 구조, 구제, 구세주",
     "root": "salvare (구하다) + tion",
-    "tag": "salv (온전한·구하다)",
+    "tag": "sol / salv / hol (온전한·전체)",
     "origin": "라틴어 salvatio(구원, salvare '구하다'에서) → 죄와 위험에서 구해 냄 → 구원, 구조, 구제."
   },
   {
     "root": "salvare (구하다) + age",
-    "tag": "salv (온전한·구하다)",
+    "tag": "sol / salv / hol (온전한·전체)",
     "origin": "중세 라틴어 salvagium(구조, salvare '구하다'에서) → 난파선·화재에서 물건을 구해 냄 → 구조, 인양, 회수. salvageable은 '구해 낼 수 있는'입니다.",
     "forms": [
       {
