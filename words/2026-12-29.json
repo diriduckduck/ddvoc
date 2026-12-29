@@ -1,0 +1,124 @@
+[
+  {
+    "word": "wither",
+    "pos": "동사",
+    "mean": "시들다, 말라 죽다, 약해지다, 쇠퇴하다",
+    "root": "중세 영어 widren (바람·날씨에 노출하다)",
+    "tag": "with (맞서·뒤로)",
+    "origin": "중세 영어 widren(weather의 변형, '비바람에 내놓다') → 비바람을 맞아 말라 버리다 → 시들다, 말라 죽다, 약해지다. 겉모양만 with와 비슷하고 실제로는 weather(날씨) 계열입니다."
+  },
+  {
+    "root": "with (뒤로) + draw (당기다)",
+    "tag": "with (맞서·뒤로)",
+    "origin": "고대 영어 with는 원래 '맞서, 거슬러, 뒤로'라는 뜻이었습니다(지금의 '함께'는 나중 뜻). with(뒤로) + draw(끌다) → '뒤로 끌어당기다' → 철수하다, (돈을) 인출하다, 물러나다. withdrawal은 철수, 인출, 금단 (증상)입니다.",
+    "forms": [
+      {
+        "word": "withdraw",
+        "pos": "동사",
+        "mean": "철수하다, 물러나다, 인출하다, 취소하다, 탈퇴하다"
+      },
+      {
+        "word": "withdrawal",
+        "pos": "명사",
+        "mean": "철수, 철회, 인출, 탈퇴, 금단 (증상)"
+      }
+    ]
+  },
+  {
+    "word": "withhold",
+    "pos": "동사",
+    "mean": "주지 않다, 보류하다, 억제하다, 원천징수하다",
+    "root": "with (뒤로) + hold (잡다)",
+    "tag": "with (맞서·뒤로)",
+    "origin": "고대 영어 with는 원래 '맞서, 거슬러, 뒤로'라는 뜻이었습니다(지금의 '함께'는 나중 뜻). with(뒤로) + hold(잡다) → '뒤로 붙잡아 두다' → 주지 않다, 보류하다, 억누르다. 원천징수(withholding tax)도 세금을 '미리 붙잡아 두는' 것입니다."
+  },
+  {
+    "word": "withstand",
+    "pos": "동사",
+    "mean": "견디다, 버티다, 저항하다, 이겨 내다",
+    "root": "with (맞서) + stand (서다)",
+    "tag": "with (맞서·뒤로)",
+    "origin": "고대 영어 with는 원래 '맞서, 거슬러, 뒤로'라는 뜻이었습니다(지금의 '함께'는 나중 뜻). with(맞서) + stand(서다) → '맞서서 버티고 서다' → 견디다, 저항하다."
+  },
+  {
+    "word": "notwithstanding",
+    "pos": "전치사/부사",
+    "mean": "~에도 불구하고, 그럼에도 불구하고",
+    "root": "not + with (맞서) + standing",
+    "tag": "with (맞서·뒤로)",
+    "origin": "not + withstanding(맞서 버티는) → '(그것이) 가로막고 서 있지 않은 채로' → ~에도 불구하고. 법률·격식체에서 많이 씁니다. withstand와 뜻이 완전히 달라 따로 외워야 합니다."
+  },
+  {
+    "word": "within",
+    "pos": "전치사/부사",
+    "mean": "~ 이내에, ~ 안에, ~ 범위 내에",
+    "root": "with + in (안에)",
+    "tag": "with (맞서·뒤로)",
+    "origin": "with + in(안에) → 고대 영어 withinnan '안쪽에' → ~ 이내에, ~ 안에. without(밖에, ~없이)의 짝입니다."
+  },
+  {
+    "root": "고대 영어 stieran (키를 잡다)",
+    "tag": "sta / stead (서다)",
+    "origin": "고대 영어 stieran(키를 잡다, 이끌다)에서 → 조종하다, 이끌다. 배를 곧게 '세워' 나가게 하는 키(stēor)와 연결되며 sta(서다) 계열로 봅니다. steering wheel은 자동차 핸들입니다.",
+    "forms": [
+      {
+        "word": "steer",
+        "pos": "동사/명사",
+        "mean": "조종하다, 운전하다, 이끌다, (어떤 방향으로) 몰고 가다, 조언"
+      },
+      {
+        "word": "steering",
+        "pos": "명사",
+        "mean": "조종, 조타 장치, 핸들 조작"
+      }
+    ]
+  },
+  {
+    "word": "rudder",
+    "pos": "명사",
+    "mean": "방향타, (배의) 키, 지침",
+    "root": "고대 영어 rōþor (노)",
+    "tag": "sta / stead (서다)",
+    "origin": "고대 영어 rōþor(노, 노 젓는 막대; row '노를 젓다'와 같은 뿌리) → 배 뒤쪽의 방향타. steer와 뜻이 가까워 함께 나왔지만 '서다(sta)'와는 다른 어원입니다."
+  },
+  {
+    "word": "stead",
+    "pos": "명사",
+    "mean": "대신, 자리, 도움",
+    "root": "고대 영어 stede (자리)",
+    "tag": "sta / stead (서다)",
+    "origin": "고대 영어 stede(서 있는 자리; stand와 같은 뿌리 *sta-) → 자리, 대신. in someone's stead(~을 대신하여), homestead(집터)에 남아 있습니다."
+  },
+  {
+    "word": "instead",
+    "pos": "부사",
+    "mean": "대신에, 그 대신",
+    "root": "in + stead (자리)",
+    "tag": "sta / stead (서다)",
+    "origin": "in(~에) + stead(자리) → '(그것의) 자리에' → 대신에. stead가 들어간 표현 중 가장 흔하게 쓰입니다."
+  },
+  {
+    "word": "steady",
+    "pos": "형용사/동사",
+    "mean": "꾸준한, 안정된, 확고한, 흔들림 없는, 안정시키다",
+    "root": "stead (자리) + y",
+    "tag": "sta / stead (서다)",
+    "origin": "stead(자리) + -y → '제자리에 서 있는' → 흔들림 없는, 꾸준한, 안정된."
+  },
+  {
+    "word": "unsteady",
+    "pos": "형용사",
+    "mean": "불안정한, 흔들리는, 비틀거리는",
+    "root": "un (아닌) + steady",
+    "tag": "sta / stead (서다)",
+    "origin": "un(아닌) + steady(안정된) → 불안정한, 흔들리는. steady의 반대말입니다."
+  },
+  {
+    "word": "stadium",
+    "pos": "명사",
+    "mean": "경기장, 스타디움",
+    "root": "그리스어 stadion (경주 거리)",
+    "tag": "sta / stead (서다)",
+    "origin": "그리스어 stadion(약 185m의 거리 단위, *sta- '서다'와 연결되는 '고정된 거리'라는 설) → 그 거리를 달리던 경주로 → 경기장. 복수형은 stadiums 또는 stadia입니다."
+  }
+]
