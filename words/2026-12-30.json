@@ -1,0 +1,173 @@
+[
+  {
+    "root": "super (위에) + stare (서다)",
+    "tag": "sta / stead (서다)",
+    "origin": "라틴어 super(위에) + stare(서다) → superstitio '무언가 위에 서 있음' → 이성 너머의 것을 두려워하며 서 있는 상태 → 미신. 정확한 의미 변화 과정은 학자마다 설명이 갈립니다.",
+    "forms": [
+      {
+        "word": "superstition",
+        "pos": "명사",
+        "mean": "미신, 미신적 관습"
+      },
+      {
+        "word": "superstitious",
+        "pos": "형용사",
+        "mean": "미신적인, 미신을 믿는"
+      }
+    ]
+  },
+  {
+    "root": "sub (아래에, 대신) + statuere (세우다)",
+    "tag": "sta / stead (서다)",
+    "origin": "라틴어 sub(아래에, 대신) + 라틴어 statuere(세우다, stare '서다'에서) → '대신 그 자리에 세우다' → 대체하다, 대신하다, 대리인.",
+    "forms": [
+      {
+        "word": "substitute",
+        "pos": "동사/명사",
+        "mean": "대체하다, 대신하다, 대리인, 대체물, 교체 선수"
+      },
+      {
+        "word": "substitution",
+        "pos": "명사",
+        "mean": "대체, 대리, 교체, 치환"
+      }
+    ]
+  },
+  {
+    "word": "substituent",
+    "pos": "명사",
+    "mean": "치환기, 치환체",
+    "root": "sub (대신) + statuere (세우다) + ent",
+    "tag": "sta / stead (서다)",
+    "origin": "substitute(대신 세우다) + -ent(~하는 것) → 화학에서 분자의 수소 원자 '대신 들어선' 원자나 작용기 → 치환기. 일상어보다 화학 용어로 쓰입니다."
+  },
+  {
+    "root": "pro (앞에) + statuere (세우다)",
+    "tag": "sta / stead (서다)",
+    "origin": "라틴어 pro(앞에) + 라틴어 statuere(세우다, stare '서다'에서) → '사람들 앞에 내세우다, 공개적으로 내놓다' → 성매매 종사자, (재능을) 팔아먹다. prostitution은 성매매입니다.",
+    "forms": [
+      {
+        "word": "prostitute",
+        "pos": "명사/동사",
+        "mean": "성매매 종사자, 매춘부, (재능을) 팔다, 악용하다"
+      },
+      {
+        "word": "prostitution",
+        "pos": "명사",
+        "mean": "성매매, 매춘, (재능의) 악용"
+      }
+    ]
+  },
+  {
+    "root": "in (안에) + statuere (세우다)",
+    "tag": "sta / stead (서다)",
+    "origin": "라틴어 in(안에) + 라틴어 statuere(세우다, stare '서다'에서) → '세워서 자리 잡게 하다' → 설립하다, 시작하다. 세워진 것 → 기관, 제도. institutional은 '제도적인, 기관의', institutionalize는 '제도화하다'입니다.",
+    "forms": [
+      {
+        "word": "institute",
+        "pos": "명사/동사",
+        "mean": "연구소, 협회, 기관, 설립하다, 도입하다"
+      },
+      {
+        "word": "institution",
+        "pos": "명사",
+        "mean": "기관, 단체, 제도, 관습, 설립"
+      },
+      {
+        "word": "institutional",
+        "pos": "형용사",
+        "mean": "제도적인, 기관의, 공공 기관의"
+      },
+      {
+        "word": "institutionalize",
+        "pos": "동사",
+        "mean": "제도화하다, (시설에) 수용하다"
+      },
+      {
+        "word": "institutionalization",
+        "pos": "명사",
+        "mean": "제도화, 시설 수용"
+      }
+    ]
+  },
+  {
+    "root": "con (함께) + statuere (세우다)",
+    "tag": "sta / stead (서다)",
+    "origin": "라틴어 con(함께) + 라틴어 statuere(세우다, stare '서다'에서) → '함께 세워 구성하다' → 구성하다, ~이 되다. constitutive는 '구성하는, 본질적인'입니다.",
+    "forms": [
+      {
+        "word": "constitute",
+        "pos": "동사",
+        "mean": "구성하다, ~이 되다, ~에 해당하다, 설립하다"
+      },
+      {
+        "word": "constitutive",
+        "pos": "형용사",
+        "mean": "구성하는, 본질적인, 구성적인"
+      }
+    ]
+  },
+  {
+    "root": "con (함께) + statuere (세우다) + ent",
+    "tag": "sta / stead (서다)",
+    "origin": "constitute(구성하다) + -ent(~하는 것·사람) → constituent '구성하는 것, 구성원' → 구성 요소, 선거구 주민. constituency는 그 유권자 집단 → 선거구, 지지층입니다.",
+    "forms": [
+      {
+        "word": "constituent",
+        "pos": "명사/형용사",
+        "mean": "구성 요소, 유권자, 선거구 주민, 구성하는"
+      },
+      {
+        "word": "constituency",
+        "pos": "명사",
+        "mean": "선거구, 유권자, 지지층, 고객층"
+      }
+    ]
+  },
+  {
+    "root": "con (함께) + statuere (세우다) + tion",
+    "tag": "sta / stead (서다)",
+    "origin": "constitute(함께 세워 구성하다)의 명사형 → 나라가 세워진 기본 구성 → 헌법. 몸이 짜인 구성 → 체질, 체격. constitutional은 '헌법의, 체질의'입니다.",
+    "forms": [
+      {
+        "word": "constitution",
+        "pos": "명사",
+        "mean": "헌법, 체질, 체격, 구성, 설립"
+      },
+      {
+        "word": "constitutional",
+        "pos": "형용사",
+        "mean": "헌법의, 입헌의, 합헌적인, 체질상의"
+      },
+      {
+        "word": "constitutionality",
+        "pos": "명사",
+        "mean": "합헌성"
+      }
+    ]
+  },
+  {
+    "word": "unconstitutional",
+    "pos": "형용사",
+    "mean": "위헌의, 헌법에 위배되는",
+    "root": "un (아닌) + constitutional",
+    "tag": "sta / stead (서다)",
+    "origin": "un(아닌) + constitutional(합헌적인) → 헌법에 어긋나는 → 위헌의. constitutional의 반대말입니다."
+  },
+  {
+    "word": "estate",
+    "pos": "명사",
+    "mean": "사유지, 토지, 재산, 유산, (주택) 단지",
+    "root": "status (상태)",
+    "tag": "sta / stead (서다)",
+    "origin": "라틴어 status(서 있는 상태, 지위; stare '서다'에서) → 고대 프랑스어 estat → 신분에 딸린 재산 → 사유지, 재산, 단지. state(상태, 국가)와 같은 뿌리입니다."
+  },
+  {
+    "word": "real estate",
+    "pos": "명사",
+    "mean": "부동산, 부동산 중개업",
+    "root": "real (실물의) + estate (재산)",
+    "tag": "sta / stead (서다)",
+    "origin": "real(실물의, 고정된; 라틴어 res '물건') + estate(재산) → 움직일 수 없는 실물 재산 → 부동산. 여기서 real은 '진짜'가 아니라 '토지·건물 같은 물건'이라는 뜻입니다."
+  }
+]
